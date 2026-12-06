@@ -1,8 +1,1 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "io.github.okumektebim.twa",
-    "sha256_cert_fingerprints": ["D5:F3:A9:82:4F:E4:33:F2:06:08:EB:EE:7B:76:AF:86:42:BE:E2:36:70:C8:EE:9A:D6:45:59:B7:DC:3B:88:A0"]
-  }
-}]
+[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"io.github.okumektebim.twa","sha256_cert_fingerprints":["D5:F3:A9:82:4F:E4:33:F2:06:08:EB:EE:7B:76:AF:86:42:BE:E2:36:70:C8:EE:9A:D6:45:59:B7:DC:3B:88:A0","C7:3E:DB:81:36:72:BC:2F:F8:4C:EF:CB:BA:BD:F6:7B:52:11:09:2C:8F:8D:D9:34:35:18:DB:3A:A2:5F:35:B8"]}}]
